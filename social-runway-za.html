@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Social Runway ZA - Professional photography portfolio capturing fashion, events, and lifestyle moments. Book your shoot with Fanie and team.">
+    <meta name="keywords" content="photography, portfolio, fashion, events, lifestyle, South Africa, photographer">
+    <meta name="author" content="Social Runway ZA">
+    <meta property="og:title" content="Social Runway ZA | Photography Portfolio">
+    <meta property="og:description" content="Premium photography services capturing your best moments.">
+    <meta property="og:type" content="website">
+    <title>Social Runway ZA | Professional Photography Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap');
+        
+        * {
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+        }
+        
+        .title-font {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: -1px;
+        }
+        
+        .portfolio-image {
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, #e5e7eb 0%, #d1d5db 100%);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .portfolio-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+        
+        .cta-button {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #000;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .social-icon {
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-3px);
+            color: #000;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="#" class="title-font text-2xl font-bold text-black">
+                        Social Runway ZA
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#portfolio" class="nav-link text-gray-700 hover:text-black font-medium">Portfolio</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-black font-medium">About</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-black font-medium">Contact</a>
+                </div>
+                <button class="md:hidden text-gray-700" id="menu-toggle">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200">
+        <div class="px-2 pt-2 pb-3 space-y-1">
+            <a href="#portfolio" class="block px-3 py-2 rounded-md text-gray-700 hover:bg-gray-100">Portfolio</a>
+            <a href="#about" class="block px-3 py-2 rounded-md text-gray-700 hover:bg-gray-100">About</a>
+            <a href="#contact" class="block px-3 py-2 rounded-md text-gray-700 hover:bg-gray-100">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-32 md:py-48 text-center fade-in">
+        <div class="max-w-4xl mx-auto px-4">
+            <h1 class="title-font text-5xl md:text-7xl font-bold mb-6">
+                Capturing Moments, Creating Memories
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
+                Professional photography that tells your story. Fashion, events, lifestyle—we capture what matters.
+            </p>
+            <a href="#contact" class="inline-block cta-button text-white px-8 py-4 rounded-full font-semibold text-lg">
+                Book Your Shoot
+            </a>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="title-font text-4xl md:text-5xl font-bold mb-4">Our Portfolio</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Explore our collection of professional photography across fashion, events, and lifestyle categories.
+                </p>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Portfolio Items - Replace with actual images -->
+                <div class="portfolio-image rounded-xl overflow-hidden flex items-center justify-center text-gray-500 font-semibold">
+                    <span class="text-center">
+                        <i class="fas fa-image text-4xl mb-2"></i>
+                        <p>Fashion Shoot</p>
+                    </span>
+                </div>
+                <div class="portfolio-image rounded-xl overflow-hidden flex items-center justify-center text-gray-500 font-semibold">
+                    <span class="text-center">
+                        <i class="fas fa-image text-4xl mb-2"></i>
+                        <p>Event Coverage</p>
+                    </span>
+                </div>
+                <div class="portfolio-image rounded-xl overflow-hidden flex items-center justify-center text-gray-500 font-semibold">
+                    <span class="text-center">
+                        <i class="fas fa-image text-4xl mb-2"></i>
+                        <p>Lifestyle</p>
+                    </span>
+                </div>
+                <div class="portfolio-image rounded-xl overflow-hidden flex items-center justify-center text-gray-500 font-semibold">
+                    <span class="text-center">
+                        <i class="fas fa-image text-4xl mb-2"></i>
+                        <p>Brand Collaboration</p>
+                    </span>
+                </div>
+                <div class="portfolio-image rounded-xl overflow-hidden flex items-center justify-center text-gray-500 font-semibold">
+                    <span class="text-center">
+                        <i class="fas fa-image text-4xl mb-2"></i>
+                        <p>Portrait Session</p>
+                    </span>
+                </div>
+                <div class="portfolio-image rounded-xl overflow-hidden flex items-center justify-center text-gray-500 font-semibold">
+                    <span class="text-center">
+                        <i class="fas fa-image text-4xl mb-2"></i>
+                        <p>Special Moments</p>
+                    </span>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <p class="text-gray-600 mb-6">📸 Upload your images to showcase your best work</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h2 class="title-font text-4xl font-bold mb-6">About Social Runway ZA</h2>
+                    <p class="text-gray-700 text-lg mb-4 leading-relaxed">
+                        We're a passionate team of photographers dedicated to capturing authentic moments that tell compelling stories. With expertise in fashion, events, and lifestyle photography, we bring creative vision and technical excellence to every project.
+                    </p>
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Based in South Africa, we work with brands, influencers, and individuals to create stunning visual content that stands out. Whether it's a high-fashion editorial, corporate event, or personal photoshoot, we deliver exceptional results.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Professional editing & post-production</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Fast turnaround times</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Customizable packages</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Full digital rights included</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in hidden md:block">
+                    <div class="bg-gradient-to-br from-gray-200 to-gray-300 rounded-2xl h-96 flex items-center justify-center">
+                        <i class="fas fa-camera text-6xl text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="title-font text-4xl font-bold mb-4">Our Services</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Tailored photography solutions for every need
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl p-8 text-center shadow-md hover:shadow-lg transition">
+                    <i class="fas fa-person text-4xl text-black mb-4"></i>
+                    <h3 class="title-font text-2xl font-bold mb-3">Fashion Photography</h3>
+                    <p class="text-gray-600">Professional fashion shoots with styling, makeup, and professional editing.</p>
+                </div>
+                <div class="bg-white rounded-xl p-8 text-center shadow-md hover:shadow-lg transition">
+                    <i class="fas fa-calendar text-4xl text-black mb-4"></i>
+                    <h3 class="title-font text-2xl font-bold mb-3">Events</h3>
+                    <p class="text-gray-600">Coverage for conferences, product launches, weddings, and special occasions.</p>
+                </div>
+                <div class="bg-white rounded-xl p-8 text-center shadow-md hover:shadow-lg transition">
+                    <i class="fas fa-users text-4xl text-black mb-4"></i>
+                    <h3 class="title-font text-2xl font-bold mb-3">Brand Content</h3>
+                    <p class="text-gray-600">Social media content creation and brand collaborations for influencers.</p>
+                </div>
+                <div class="bg-white rounded-xl p-8 text-center shadow-md hover:shadow-lg transition">
+                    <i class="fas fa-headshot text-4xl text-black mb-4"></i>
+                    <h3 class="title-font text-2xl font-bold mb-3">Portraits</h3>
+                    <p class="text-gray-600">Stunning portrait sessions for headshots, profiles, and personal branding.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-24 hero-gradient text-white text-center fade-in">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="title-font text-4xl md:text-5xl font-bold mb-6">Ready for a Shoot?</h2>
+            <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                Let's create something amazing together. Get in touch with us on TikTok or send an email to book your session.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://www.tiktok.com/@socialrunwayza" target="_blank" rel="noopener noreferrer" class="cta-button text-white px-8 py-4 rounded-full font-semibold text-lg inline-flex items-center justify-center">
+                    <i class="fab fa-tiktok mr-3"></i>
+                    Message on TikTok
+                </a>
+                <a href="mailto:contact@socialrunwayza.com" class="bg-white text-black px-8 py-4 rounded-full font-semibold text-lg inline-flex items-center justify-center hover:bg-gray-100 transition">
+                    <i class="fas fa-envelope mr-3"></i>
+                    Email Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="title-font text-2xl font-bold mb-4">Social Runway ZA</h3>
+                    <p class="text-gray-400">Professional photography capturing your best moments in South Africa.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#portfolio" class="hover:text-white transition">Portfolio</a></li>
+                        <li><a href="#about" class="hover:text-white transition">About</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Follow Us</h4>
+                    <div class="flex space-x-6">
+                        <a href="https://www.tiktok.com/@socialrunwayza" target="_blank" rel="noopener noreferrer" class="social-icon text-gray-400 text-2xl">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.instagram.com/socialrunwayza" target="_blank" rel="noopener noreferrer" class="social-icon text-gray-400 text-2xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/socialrunwayza" target="_blank" rel="noopener noreferrer" class="social-icon text-gray-400 text-2xl">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8">
+                <p class="text-gray-400 text-center">
+                    &copy; 2026 Social Runway ZA. All rights reserved. | Captured by Fanie & Team
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Close mobile menu when clicking on links
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Smooth scroll behavior for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Observe elements for fade-in animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+
+</body>
+</html>
